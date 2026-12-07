@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REBAG – Carry the Change</title>
+<meta name="description" content="REBAG: Reuse Fabric. Redefine Fashion. Explore the bags, the idea and make your pledge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bag="pink">
+<div class="progress" aria-hidden="true"></div>
+<div id="curtain" aria-hidden="true"><span>REBAG</span></div>
+
+<header class="nav">
+  <a class="logo" href="#top">REBAG</a>
+  <nav aria-label="Main">
+    <a href="#problem">The problem</a>
+    <a href="#watch">Watch</a>
+    <a href="#collection">Collection</a>
+    <a href="#how">How it works</a>
+    <a href="#pledge">Pledge</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" id="heroSection">
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <h1>Carry the change.</h1>
+      <p class="tag">Reuse Fabric. Redefine Fashion.</p>
+      <p class="lead">Tote bags made from fabric that already exists, built to be carried for years instead of minutes.</p>
+      <div class="swatches" role="group" aria-label="Choose a bag colour">
+        <button class="sw" data-pick="pink" aria-pressed="true"><i></i>Pink</button>
+        <button class="sw" data-pick="cream" aria-pressed="false"><i></i>Cream</button>
+        <button class="sw" data-pick="navy" aria-pressed="false"><i></i>Navy</button>
+      </div>
+      <p class="hint">Move your cursor or finger across the page to stir the threads. Click to scatter them.</p>
+    </div>
+    <div class="hero-bag"><img id="heroBag" src="assets/pink-bag.png" alt="The pink REBAG tote bag"></div>
+  </section>
+
+  <section id="problem" class="problem">
+    <div class="wrap">
+      <h2>One plastic bag.<br>Used for minutes.<br>Stays for generations.</h2>
+      <div class="calc">
+        <label for="perWeek">How many plastic bags do you take home each week?</label>
+        <div class="calc-row"><input id="perWeek" type="range" min="1" max="30" value="5"><output id="perWeekOut">5</output></div>
+        <p class="calc-result" aria-live="polite"><strong id="yearCount">260</strong> plastic bags a year. <span id="tenCount">2,600</span> in ten years.</p>
+        <p class="calc-note">One REBAG can take over every one of those trips.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" class="watch">
+    <div class="wrap">
+      <h2>Watch the reveal.</h2>
+      <p class="lead">The reveals behind Carry the Change. Pick a scene, or let them play one after another.</p>
+      <div class="watch-grid">
+        <figure class="player">
+          <video id="player" controls playsinline preload="metadata" poster="assets/video/pink.jpg">
+            <source id="playerSrc" src="assets/video/pink.mp4" type="video/mp4">
+            Your browser can't play this video.
+          </video>
+          <figcaption><strong id="vTitle">The pink reveal</strong><span id="vNote">Loud, warm and easy to spot. 3 seconds.</span></figcaption>
+        </figure>
+        <ul class="playlist" aria-label="Choose a video">
+          <li><button class="vid" aria-current="true" data-src="assets/video/pink.mp4" data-poster="assets/video/pink.jpg" data-title="The pink reveal" data-note="Loud, warm and easy to spot. 3 seconds."><img src="assets/video/pink.jpg" alt=""><span><b>The pink reveal</b><small>3 seconds</small></span></button></li>
+          <li><button class="vid" data-src="assets/video/navy.mp4" data-poster="assets/video/navy.jpg" data-title="The navy reveal" data-note="Deep and calm, with a patterned trim. 3 seconds."><img src="assets/video/navy.jpg" alt=""><span><b>The navy reveal</b><small>3 seconds</small></span></button></li>
+          <li><button class="vid" data-src="assets/video/cream.mp4" data-poster="assets/video/cream.jpg" data-title="The cream reveal" data-note="Soft and plain, goes with everything. 3 seconds."><img src="assets/video/cream.jpg" alt=""><span><b>The cream reveal</b><small>3 seconds</small></span></button></li>
+          <li><button class="vid" data-src="assets/video/all-three.mp4" data-poster="assets/video/all-three.jpg" data-title="All three together" data-note="Pink, cream and navy side by side. 5 seconds."><img src="assets/video/all-three.jpg" alt=""><span><b>All three together</b><small>5 seconds</small></span></button></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" class="collection">
+    <div class="wrap"><h2>Three bags. One idea.</h2></div>
+    <div class="panels">
+      <details class="panel" data-bag="pink" open>
+        <summary><img src="assets/pink-bag.png" alt="Pink REBAG tote"><span class="pname">The Pink One</span><span class="pline">Loud, warm and easy to find at the bottom of a backpack.</span></summary>
+        <p>Made for market runs, library days and the walk home. Pick it when you want the bag to be part of the outfit.</p>
+      </details>
+      <details class="panel" data-bag="cream">
+        <summary><img src="assets/cream-bag.png" alt="Cream REBAG tote"><span class="pname">The Cream One</span><span class="pline">Soft, plain and goes with everything you own.</span></summary>
+        <p>The everyday bag. A clean canvas for stickers, pins and the marks of daily use.</p>
+      </details>
+      <details class="panel" data-bag="navy">
+        <summary><img src="assets/navy-bag.png" alt="Navy REBAG tote"><span class="pname">The Navy One</span><span class="pline">Deep, calm and wide enough for a laptop.</span></summary>
+        <p>The one for class, work and long days out. A patterned trim gives it detail without shouting.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="wrap">
+      <h2>From old fabric to everyday bag.</h2>
+      <ol class="steps">
+        <li><b>1</b><h3>Reuse fabric</h3><p>We start with material that already exists, so nothing new has to be made from scratch.</p></li>
+        <li><b>2</b><h3>Redefine fashion</h3><p>That fabric becomes a bag with its own colour and character. Reused should look good.</p></li>
+        <li><b>3</b><h3>Carry the change</h3><p>You take it out every day. Each trip with a REBAG is one less trip with a plastic bag.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="pledge" class="pledge">
+    <div class="wrap pledge-grid">
+      <div>
+        <h2>Make your pledge.</h2>
+        <p class="lead">Choose a bag, add your name and get a card you can copy and share.</p>
+        <form id="pledgeForm">
+          <label for="pname">Your name</label>
+          <input id="pname" name="name" type="text" maxlength="24" autocomplete="given-name" placeholder="Your first name" required>
+          <fieldset><legend>Your bag</legend>
+            <label><input type="radio" name="bag" value="pink" checked> Pink</label>
+            <label><input type="radio" name="bag" value="cream"> Cream</label>
+            <label><input type="radio" name="bag" value="navy"> Navy</label>
+          </fieldset>
+          
+        </form>
+      </div>
+      <div class="card-wrap">
+        <div id="card" class="card" data-bag="pink" aria-live="polite">
+          <img id="cardBag" src="assets/pink-bag.png" alt="">
+          <p class="card-name" id="cardName">Your name here</p>
+          <p class="card-line" id="cardLine">carries the change in pink.</p>
+          <p class="card-tag">REBAG · Reuse Fabric. Redefine Fashion.</p>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>REBAG</strong>
+  <span class="tag">Reuse Fabric. Redefine Fashion.</span>
+  <span>Campaign: Carry the Change</span>
+</footer>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
